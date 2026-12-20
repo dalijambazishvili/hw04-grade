@@ -1,0 +1,43 @@
+const score =87;
+let grade
+if (score >=91) {
+    grade="A";
+} else if ( score>= 81){
+    grade="B";
+} else if (score>=71){
+    grade="C";
+} else if (score>=61) {
+    grade="D";
+} else if (score>=51) {
+    grade="E";
+} else {
+    grade="F";
+}
+
+const status=score >= 51? "passed": "not passed";
+let message;
+switch (grade) {
+    case "A":
+        message = "Excellent";
+        break;
+        case "B":
+            message="very good";
+            break;
+    case "C":
+        message="good";
+        break;
+    case "D":
+        message="satisfactory";
+        break;
+    case "E":
+        message = "sufficient";
+        break;
+    case "F":
+        message= "failure";
+        break;
+    default: message="invalid grade";
+}
+console.log(`grade: ${score} `);
+console.log(`score: ${score}`);
+console.log(`status: ${status}`);
+console.log(`message: ${message}`);
